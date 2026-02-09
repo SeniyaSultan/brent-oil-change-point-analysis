@@ -1,0 +1,32 @@
+
+KEY ASSUMPTIONS:
+1. Data Quality: Historical prices are accurate, adjusted for splits/dividends
+2. Market Efficiency: Prices reflect all available information
+3. Event Impact: Geopolitical events are exogenous shocks to the market
+4. Time Scale: Daily frequency captures relevant price movements
+5. Stationarity: Returns series is stationary for statistical modeling
+6. Independence: Price changes are independent conditional on events
+
+LIMITATIONS:
+1. Causality vs Correlation: Events coinciding with price changes ≠ causation
+2. Confounding Factors: Multiple simultaneous events obscure individual impacts
+3. Anticipation Effects: Markets may price in events before they occur
+4. Data Limitations: Only price data (no volume, open interest, fundamentals)
+5. Model Simplification: Real markets are more complex than any model
+6. Historical Bias: Past patterns may not predict future behavior
+7. Liquidity Effects: Market depth and liquidity not considered
+8. Global Context: Macroeconomic factors beyond events not included
+
+CAUSAL INFERENCE CHALLENGES:
+• Temporal precedence alone insufficient for causality
+• Need for counterfactual analysis (what would have happened without event?)
+• Unobserved confounders may explain both event and price change
+• Market sentiment and expectations difficult to quantify
+• Gradual vs abrupt changes hard to distinguish
+
+RECOMMENDATIONS FOR INTERPRETATION:
+1. Treat results as correlational, not causal
+2. Consider economic plausibility of identified relationships
+3. Use multiple event windows for robustness
+4. Combine quantitative with qualitative analysis
+5. Acknowledge uncertainty in all estimates

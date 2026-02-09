@@ -1,0 +1,24 @@
+{
+  "period_start": "1987-05-20",
+  "period_end": "2022-09-30",
+  "total_days": 12918,
+  "mean_price": 72.381484864502,
+  "median_price": 72.72589167313623,
+  "std_price": 20.090059213027406,
+  "min_price": 10.502491129624747,
+  "max_price": 129.36945999819085,
+  "mean_daily_return": 1.1948995160634883,
+  "std_daily_return": 16.301327562339672,
+  "sharpe_ratio_annual": 1.1636133127656776,
+  "total_events": 22,
+  "event_types": [
+    "war",
+    "economic",
+    "opec",
+    "geopolitical",
+    "natural",
+    "attack",
+    "pandemic",
+    "sanctions"
+  ]
+}

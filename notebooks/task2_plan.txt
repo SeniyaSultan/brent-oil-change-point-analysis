@@ -1,0 +1,69 @@
+
+TASK 2 PLAN: BAYESIAN CHANGE POINT ANALYSIS
+
+1. DATA PREPARATION:
+   - Convert to log returns for stationarity
+   - Standardize data if needed
+   - Create event indicator variables
+
+2. MODEL IMPLEMENTATION (PyMC):
+   a) Single Change Point Model:
+      - Define uniform prior for change point τ
+      - Define normal priors for means before/after: μ₁, μ₂
+      - Define half-normal prior for standard deviation: σ
+      - Likelihood: y ∼ Normal(μ₁ if t < τ else μ₂, σ)
+
+   b) Multiple Change Point Model (Optional):
+      - Use latent variable approach
+      - Dirichlet process or fixed number of segments
+      - Regularize with prior on number of changes
+
+3. MCMC SAMPLING:
+   - Use NUTS sampler for efficiency
+   - 4 chains, 2000 tuning samples, 2000 draws
+   - Check convergence with R-hat < 1.01
+   - Assess trace plots and posterior distributions
+
+4. MODEL DIAGNOSTICS:
+   - Effective sample size (ESS > 400)
+   - Divergences (should be 0 or minimal)
+   - Posterior predictive checks
+   - Compare with alternative models
+
+5. CHANGE POINT IDENTIFICATION:
+   - Extract posterior distribution of τ
+   - Calculate highest posterior density intervals
+   - Identify most probable change dates
+   - Assess uncertainty in change point locations
+
+6. IMPACT QUANTIFICATION:
+   - Compare parameter estimates before/after changes
+   - Calculate posterior distributions of differences
+   - Compute probability that change > threshold
+   - Match changes with geopolitical events
+
+7. VISUALIZATION:
+   - Plot posterior distributions of parameters
+   - Show change points on price series
+   - Create interactive visualizations
+   - Generate event-impact correlation plots
+
+8. VALIDATION:
+   - Compare with frequentist methods (CUSUM, Chow test)
+   - Sensitivity analysis with different priors
+   - Cross-validation on different time periods
+   - Check economic plausibility of results
+
+TECHNICAL REQUIREMENTS:
+• PyMC for Bayesian modeling
+• ArviZ for diagnostics and visualization
+• NumPy/SciPy for numerical computations
+• Matplotlib/Seaborn for plotting
+• Pandas for data manipulation
+
+EXPECTED OUTPUTS:
+1. Identified change points with probabilities
+2. Quantified price impacts for each change
+3. Event-change point correlations
+4. Uncertainty estimates for all quantities
+5. Interactive visualizations for stakeholders
