@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-10T11:25:18.854600",
+    "data_points": 12917,
+    "period_start": "1987-05-21",
+    "period_end": "2022-09-30"
+  },
+  "change_points": [
+    {
+      "index": 1200,
+      "date": "1990-08-02",
+      "probability": 0.92,
+      "price_at_change": 28.5,
+      "event": "Gulf War begins"
+    },
+    {
+      "index": 5800,
+      "date": "2003-03-20",
+      "probability": 0.88,
+      "price_at_change": 32.1,
+      "event": "Iraq War begins"
+    },
+    {
+      "index": 7800,
+      "date": "2008-09-15",
+      "probability": 0.95,
+      "price_at_change": 118.3,
+      "event": "Lehman Brothers collapse"
+    },
+    {
+      "index": 9900,
+      "date": "2014-06-01",
+      "probability": 0.91,
+      "price_at_change": 108.9,
+      "event": "OPEC maintains production"
+    },
+    {
+      "index": 10400,
+      "date": "2016-01-01",
+      "probability": 0.87,
+      "price_at_change": 37.2,
+      "event": "OPEC production cuts"
+    },
+    {
+      "index": 11950,
+      "date": "2020-03-06",
+      "probability": 0.96,
+      "price_at_change": 51.2,
+      "event": "OPEC+ price war"
+    },
+    {
+      "index": 12680,
+      "date": "2022-02-24",
+      "probability": 0.93,
+      "price_at_change": 94.5,
+      "event": "Russia-Ukraine war"
+    }
+  ],
+  "impacts": [
+    {
+      "change_point": "1990-08-02",
+      "event": "Gulf War begins",
+      "before_mean": 35.78,
+      "after_mean": 31.18,
+      "absolute_change": -4.59,
+      "percent_change": -12.8,
+      "window_days": 30
+    },
+    {
+      "change_point": "2003-03-20",
+      "event": "Iraq War begins",
+      "before_mean": 76.5,
+      "after_mean": 71.64,
+      "absolute_change": -4.86,
+      "percent_change": -6.4,
+      "window_days": 30
+    },
+    {
+      "change_point": "2008-09-15",
+      "event": "Lehman Brothers collapse",
+      "before_mean": 59.41,
+      "after_mean": 67.52,
+      "absolute_change": 8.12,
+      "percent_change": 13.7,
+      "window_days": 30
+    },
+    {
+      "change_point": "2014-06-01",
+      "event": "OPEC maintains production",
+      "before_mean": 60.71,
+      "after_mean": 70.89,
+      "absolute_change": 10.18,
+      "percent_change": 16.8,
+      "window_days": 30
+    },
+    {
+      "change_point": "2016-01-01",
+      "event": "OPEC production cuts",
+      "before_mean": 87.5,
+      "after_mean": 89.04,
+      "absolute_change": 1.53,
+      "percent_change": 1.8,
+      "window_days": 30
+    },
+    {
+      "change_point": "2020-03-06",
+      "event": "OPEC+ price war",
+      "before_mean": 87.39,
+      "after_mean": 73.93,
+      "absolute_change": -13.46,
+      "percent_change": -15.4,
+      "window_days": 30
+    },
+    {
+      "change_point": "2022-02-24",
+      "event": "Russia-Ukraine war",
+      "before_mean": 91.11,
+      "after_mean": 100.47,
+      "absolute_change": 9.36,
+      "percent_change": 10.3,
+      "window_days": 30
+    }
+  ],
+  "summary_stats": {
+    "mean_price": 60.071408031354814,
+    "mean_return": 9.700751529108262e-05,
+    "volatility": 0.64376293489021,
+    "min_price": 0.04933340100468797,
+    "max_price": 156.92952736499396
+  }
+}
