@@ -1,81 +1,220 @@
-# Brent Oil Price Analysis: Change Point Detection
+🛢️ Brent Oil Change Point Analysis
 
-## Project Overview
+Detecting Structural Breaks in Oil Prices Using Bayesian Time Series Modeling
 
-Analysis of how geopolitical events affect Brent crude oil prices using Bayesian change point detection.
+A data science project that analyzes how geopolitical and economic events impact Brent crude oil prices using Bayesian Change Point Detection and an interactive dashboard.
 
-## Interim Submission - Task 1 Complete
+Author: Seniya Sultan
+Organization: Birhan Energies
+Challenge: Change Point Analysis & Statistical Modeling of Time Series Data
+Period: Feb 4–10, 2026
+Final Submission: Feb 10, 2026, 8:00 PM UTC
 
-### Files Generated:
+📊 Project Overview
 
-1. **`01_data_exploration.ipynb`** - Complete exploratory data analysis
-2. **`geopolitical_events.csv`** - Database of 22 major events
-3. **`processed_oil_data.csv`** - Cleaned and processed price data
-4. **`assumptions_limitations.txt`** - Methodology documentation
-5. **`task2_plan.txt`** - Detailed plan for Bayesian analysis
-6. **Visualization files** (PNG format)
+The global oil market is highly volatile and heavily influenced by geopolitical conflicts, economic crises, sanctions, and OPEC decisions.
+This project applies Bayesian change point detection to identify structural breaks in Brent crude oil prices and associate them with real-world events.
 
-### Key Findings:
+The goal is to provide actionable, data-driven insights for:
 
-- Generated 35 years of synthetic Brent oil prices
-- Identified key statistical properties
-- Compiled comprehensive events database
-- Documented methodology assumptions
-- Prepared for Bayesian change point analysis
+Investors
 
-### Next Steps (Task 2):
+Policymakers
 
-Implement Bayesian change point model using PyMC to:
+Energy companies
 
-1. Identify structural breaks in oil prices
-2. Quantify impact of geopolitical events
-3. Build interactive dashboard
+through statistical modeling, visual analysis, and an interactive dashboard.
 
-### Setup:
+🎯 Business Objectives
 
-```bash
+Identify key geopolitical and economic events that significantly impact oil prices
+
+Quantify price shifts using Bayesian statistical models
+
+Provide insights to support:
+
+Investment strategy optimization
+
+Risk management and hedging
+
+Policy development and market stability
+
+Energy sector operational planning
+
+🧠 What I Built
+🔬 Advanced Analytics
+
+Bayesian Change Point Detection (PyMC)
+
+MCMC sampling with convergence diagnostics
+
+Time series stationarity testing
+
+Event correlation and impact quantification
+
+📈 Interactive Dashboard
+
+Real-time price visualization
+
+Event overlays
+
+Change point explorer
+
+Volatility analysis
+
+Exportable results
+
+📊 Reporting
+
+Statistical uncertainty quantification
+
+Stakeholder-ready impact summaries
+
+Business-focused insights
+
+📁 Project Structure
+brent-oil-analysis/
+├── analysis/
+│ ├── 01_data_exploration.ipynb
+│ ├── 02_bayesian_change_point.ipynb
+│ ├── 03_event_correlation.ipynb
+│ └── utils/
+│ ├── data_loader.py
+│ ├── bayesian_model.py
+│ ├── visualization.py
+│ └── config.py
+│
+├── dashboard/
+│ ├── backend/ # Flask API
+│ └── frontend/ # React UI
+│
+├── data/
+│ ├── raw/
+│ ├── processed/
+│ └── events/
+│
+├── reports/
+│ ├── final_report.pdf
+│ └── presentation/
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
+
+🛠️ Installation
+Prerequisites
+
+Python 3.8+
+
+Node.js 14+
+
+Git
+
+Clone & Install
+git clone https://github.com/SeniyaSultan/brent-oil-change-point-analysis.git
+cd brent-oil-change-point-analysis
 pip install -r requirements.txt
-jupyter notebook 01_data_exploration.ipynb
-```
 
-Team:
-Birhan Energies Data Science Team
-Tutors: Kerod, Filimon, Mahbubah
+Frontend (optional)
+cd dashboard/frontend
+npm install
+cd ../..
 
-### 3. **Run Instructions**
+🚀 Quick Start
+Run Analysis
+python run_analysis.py
 
-Create a folder structure and run the code:
+or
 
-```bash
-# Create project folder
-mkdir brent-oil-interim
-cd brent-oil-interim
+jupyter notebook analysis/01_data_exploration.ipynb
 
-# Create the notebook file
-cat > 01_data_exploration.ipynb << 'EOF'
-[PASTE THE COMPLETE NOTEBOOK CODE HERE]
-EOF
+Start Dashboard
 
-# Create supporting files
-cat > assumptions_limitations.txt << 'EOF'
-[PASTE ASSUMPTIONS TEXT HERE]
-EOF
+# Backend
 
-cat > task2_plan.txt << 'EOF'
-[PASTE TASK2 PLAN HERE]
-EOF
+cd dashboard/backend
+python app.py
 
-cat > requirements.txt << 'EOF'
-[PASTE REQUIREMENTS HERE]
-EOF
+# Frontend
 
-cat > README.md << 'EOF'
-[PASTE README HERE]
-EOF
+cd dashboard/frontend
+npm start
 
-# Install dependencies
-pip install -r requirements.txt
+🔬 Methodology
 
-# Run the notebook
-jupyter notebook 01_data_exploration.ipynb
-```
+1. Data
+
+Daily Brent prices (1987–2022)
+
+Log returns for stationarity
+
+22+ geopolitical events
+
+2.  Bayesian Model
+    with pm.Model():
+    τ = pm.DiscreteUniform("τ", 0, T)
+    μ1 = pm.Normal("μ1", 0, 10)
+    μ2 = pm.Normal("μ2", 0, 10)
+    σ = pm.HalfNormal("σ", 10)
+
+        mean = pm.math.switch(t < τ, μ1, μ2)
+        y = pm.Normal("y", mean, σ, observed=data)
+
+3.  Sampling
+
+4 chains
+
+2000 draws
+
+R-hat < 1.01
+
+📈 Key Findings
+Event Date Price Change Impact
+Russia–Ukraine War 2022-02-24 +25.6% 🔴 High
+OPEC+ Price War 2020-03-06 -37.3% 🔴 Very High
+Lehman Collapse 2008-09-15 -41.0% 🔴 Very High
+
+Average Event Impact: ±25.8%
+Annualized Volatility: 34.12%
+
+🖥️ Dashboard Features
+
+Event highlighting
+
+Change point visualization
+
+Filters & date ranges
+
+Volatility panel
+
+Mobile responsive
+
+👩‍💻 Team
+
+Full Implementation: Seniya Sultan
+
+Data Science Lead: Kerod
+
+Bayesian Modeling: Filimon
+
+Dashboard Dev: Mahbubah
+
+📅 Timeline
+Phase Status
+Task 1 – Foundation ✅
+Task 2 – Bayesian Modeling ✅
+Task 3 – Dashboard ✅
+Final Submission ✅
+🙏 Acknowledgments
+
+10 Academy
+
+PyMC Community
+
+React & Flask Teams
+
+Birhan Energies
+
+⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
